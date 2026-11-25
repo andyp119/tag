@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://v106jq3x3xx4"]
+
+[ext_resource type="PackedScene" uid="uid://da8lhxxk5elqj" path="res://Maps/map_1.tscn" id="1_wyyqj"]
+[ext_resource type="PackedScene" uid="uid://dyqhloyp6wddk" path="res://Scenes/player_1.tscn" id="2_5ymvu"]
+
+[node name="Level1" type="Node2D" unique_id=399478538]
+
+[node name="Map1" parent="." unique_id=1442198313 instance=ExtResource("1_wyyqj")]
+position = Vector2(2, 32)
+metadata/_edit_lock_ = true
+
+[node name="Player1" parent="." unique_id=1975848397 instance=ExtResource("2_5ymvu")]
+z_index = 1
+position = Vector2(785.00006, 326)

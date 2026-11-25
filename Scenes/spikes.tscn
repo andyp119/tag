@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://deb14o61ppvvc"]
+
+[ext_resource type="Texture2D" uid="uid://bp2htfld0myun" path="res://Assets/spikes.png" id="1_a5dqs"]
+[ext_resource type="Script" uid="uid://ggvc2nes1uol" path="res://Scenes/spikes.gd" id="1_gwqs2"]
+
+[node name="Spikes" type="Area2D" unique_id=1961304725]
+scale = Vector2(0.1, 0.1)
+script = ExtResource("1_gwqs2")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=531019419]
+polygon = PackedVector2Array(0, -140, 115, 101, -114, 103)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2081166887]
+texture = ExtResource("1_a5dqs")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

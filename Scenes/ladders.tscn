@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://vxqiqm30qxhy"]
+
+[ext_resource type="Script" uid="uid://orxrmsajn4pp" path="res://Scenes/ladders.gd" id="1_f4a32"]
+[ext_resource type="Texture2D" uid="uid://dxpdynlyv86kk" path="res://Assets/ladder.png" id="1_yg3bx"]
+
+[node name="Ladders" type="Area2D" unique_id=1171507047]
+script = ExtResource("1_f4a32")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1834369571]
+polygon = PackedVector2Array(-4, -51, 24, -51, 9, 51, -25, 49)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1751075435]
+scale = Vector2(0.17, 0.17)
+texture = ExtResource("1_yg3bx")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
