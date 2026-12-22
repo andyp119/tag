@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://vxqiqm30qxhy" path="res://Scenes/ladders.tscn" id="3_csn78"]
 [ext_resource type="PackedScene" uid="uid://covy7l0eqec7p" path="res://Scenes/portal.tscn" id="3_hrima"]
 [ext_resource type="PackedScene" uid="uid://deb14o61ppvvc" path="res://Scenes/spikes.tscn" id="4_csn78"]
+[ext_resource type="PackedScene" uid="uid://bqdkrc3tfmadn" path="res://Scenes/finish_line.tscn" id="5_xcoru"]
+[ext_resource type="PackedScene" uid="uid://qi3uxiskia8u" path="res://Scenes/resources.tscn" id="6_xrgew"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kvnpe"]
 size = Vector2(1689.5, 23)
@@ -71,10 +73,10 @@ size = Vector2(356, 15)
 [node name="Map1" type="Node2D" unique_id=1442198313]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2109921833]
-offset_left = -323.0
-offset_top = -458.0
-offset_right = 3182.0
-offset_bottom = 1856.0
+offset_left = 3178.0
+offset_top = -707.0
+offset_right = 6683.0
+offset_bottom = 1607.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=830437773]
 position = Vector2(850, 352)
@@ -266,3 +268,9 @@ position = Vector2(529, 390)
 position = Vector2(874, 337.00003)
 rotation = 3.1415927
 scale = Vector2(0.2, 0.2)
+
+[node name="Finish Line" parent="." unique_id=1839562559 instance=ExtResource("5_xcoru")]
+position = Vector2(966, 264)
+scale = Vector2(0.25, 0.25)
+
+[node name="Resources" parent="." unique_id=1775275704 instance=ExtResource("6_xrgew")]
